@@ -1,0 +1,5 @@
+groq
+chromadb
+sentence-transformers
+streamlit
+python-dateutil
